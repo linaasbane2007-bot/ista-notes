@@ -1,0 +1,24 @@
+{
+  "groups": [
+    { "id": 1, "code": "DEV101", "filiere": "Développement Digital", "annee": 1 },
+    { "id": 2, "code": "DEV102", "filiere": "Développement Digital", "annee": 1 },
+    { "id": 3, "code": "DEVFS201", "filiere": "Développement Full Stack", "annee": 2 }
+  ],
+  "trainees": [
+    { "id": 1, "cef": "D130001", "nom": "Alaoui", "prenom": "Sara", "dateNaissance": "2005-03-12", "groupId": 1 },
+    { "id": 2, "cef": "D130002", "nom": "Bennani", "prenom": "Youssef", "dateNaissance": "2004-11-02", "groupId": 1 },
+    { "id": 3, "cef": "D130003", "nom": "Chraibi", "prenom": "Imane", "dateNaissance": "2005-07-25", "groupId": 2 },
+    { "id": 4, "cef": "D130004", "nom": "El Idrissi", "prenom": "Amine", "dateNaissance": "2003-01-30", "groupId": 3 }
+  ],
+  "modules": [
+    { "id": 1, "code": "M201", "intitule": "Développer en React", "coefficient": 3 },
+    { "id": 2, "code": "M202", "intitule": "Approche agile", "coefficient": 2 },
+    { "id": 3, "code": "M203", "intitule": "Bases de données", "coefficient": 2 }
+  ],
+  "grades": [
+    { "id": 1, "traineeId": 1, "moduleId": 1, "cc1": 15, "cc2": 16, "efm": 14 },
+    { "id": 2, "traineeId": 1, "moduleId": 2, "cc1": 12, "cc2": 13, "efm": 15 },
+    { "id": 3, "traineeId": 2, "moduleId": 1, "cc1": 10, "cc2": 11, "efm": 9 },
+    { "id": 4, "traineeId": 3, "moduleId": 1, "cc1": 18, "cc2": 17, "efm": 16 }
+  ]
+}
