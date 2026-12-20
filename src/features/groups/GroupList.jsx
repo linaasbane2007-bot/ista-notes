@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function GroupList({ groups, onDelete }) {
   // Rendu conditionnel : message si la liste est vide
   if (groups.length === 0) {
@@ -23,6 +25,9 @@ export default function GroupList({ groups, onDelete }) {
             <td>{group.filiere}</td>
             <td>{group.annee === 1 ? '1ère année' : `${group.annee}ème année`}</td>
             <td className="text-end">
+              <Link to={`/groups/${group.id}/edit`} className="btn btn-sm btn-outline-primary me-2">
+                Modifier
+              </Link>
               <button
                 className="btn btn-sm btn-outline-danger"
                 onClick={() => onDelete(group.id)}
