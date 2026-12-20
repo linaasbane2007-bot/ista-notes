@@ -11,10 +11,10 @@
     { "id": 4, "cef": "D130004", "nom": "El Idrissi", "prenom": "Amine", "dateNaissance": "2003-01-30", "groupId": 3 }
   ],
   "modules": [
-    { "id": 1, "code": "M201", "intitule": "Développer en React", "coefficient": 3 },
-    { "id": 2, "code": "M202", "intitule": "Approche agile", "coefficient": 2 },
-    { "id": 3, "code": "M203", "intitule": "Bases de données", "coefficient": 2 }
-  ],
+  { "id": 1, "code": "M201", "intitule": "Développer en React", "coefficient": 3, "masseHoraire": 90 },
+  { "id": 2, "code": "M202", "intitule": "Approche agile", "coefficient": 2, "masseHoraire": 45 },
+  { "id": 3, "code": "M203", "intitule": "Bases de données", "coefficient": 2, "masseHoraire": 60 }
+],
   "grades": [
     { "id": 1, "traineeId": 1, "moduleId": 1, "cc1": 15, "cc2": 16, "efm": 14 },
     { "id": 2, "traineeId": 1, "moduleId": 2, "cc1": 12, "cc2": 13, "efm": 15 },
