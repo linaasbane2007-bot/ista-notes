@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { deleteTrainee, fetchTrainees, selectAllTrainees } from "../features/trainees/traineesSlice";
 import TraineeTable from "../features/trainees/TraineeTable";
+import { Link } from "react-router-dom";
 
 export default function TraineesPage(){
     const dispatch=useDispatch();
@@ -23,6 +24,9 @@ export default function TraineesPage(){
     return(
         <div className="container py-4">
             <h2 className="mb-3">gestion des stagiaires</h2>
+            <div className="mb-3">
+                <Link to="/trainees/new" className="btn btn-primary">Ajouter un stagiaire</Link>
+            </div>
             {status==='loading'&& <p>chargement...</p>}
             {error &&(
                 <div className="alert alert-danger">{error}</div>

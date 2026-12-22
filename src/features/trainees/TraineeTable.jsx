@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 export default function TraineeTable({trainees,onDelete}){
     //massage si la liste est vide
     if(trainees.length===0){
@@ -25,8 +26,10 @@ export default function TraineeTable({trainees,onDelete}){
                         <td>{trainee.prenom}</td>
                         <td>{trainee.dateNaissance}</td>
                         <td>{trainee.groupId}</td>
-                        <td className="text-end"><button className="btn btn-sm btn-outline-danger"
-                        onClick={()=>onDelete(trainee.id)}>Supprimer</button></td>
+                        <td className="text-end">
+                            <Link to={`/trainees/${trainee.id}/edit`} className="btn btn-sm btn-outline-primary me-2">Modifier</Link>
+                            <button className="btn btn-sm btn-outline-danger" onClick={()=>onDelete(trainee.id)}>Supprimer</button>
+                        </td>
                     </tr>
                 ))}
             </tbody>
