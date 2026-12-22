@@ -99,6 +99,12 @@ export default function TraineeForm(){
             setError('Veuillez remplir tous les champs.');
             return;
         }
+        //verifier la date de naissance
+        const today=new Date().toISOString().split('T')[0];
+        if(form.dateNaissance>today){
+            setError('La date de naissance ne paut pas etre dans le futur:/');
+            return;
+        }
         if(id&&!trainee){
             setError('Stagiaire introuvable.');
             return;
